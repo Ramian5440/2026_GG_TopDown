@@ -1,0 +1,1999 @@
+fileFormatVersion: 2
+guid: e7d1629571024674998abf958e5604e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7501242488066675516
+    second: Tile map_0
+  - first:
+      213: 6482037280385727714
+    second: Tile map_1
+  - first:
+      213: 6525439387732129342
+    second: Tile map_2
+  - first:
+      213: -1587929539935463316
+    second: Tile map_3
+  - first:
+      213: -1273626876192848184
+    second: Tile map_4
+  - first:
+      213: 6497261259527059804
+    second: Tile map_5
+  - first:
+      213: 5612384536095850197
+    second: Tile map_6
+  - first:
+      213: -4355657498519687644
+    second: Tile map_7
+  - first:
+      213: -3234507644958958523
+    second: Tile map_8
+  - first:
+      213: 382143527807885398
+    second: Tile map_9
+  - first:
+      213: -4641298184898536434
+    second: Tile map_10
+  - first:
+      213: 4226662300490593624
+    second: Tile map_11
+  - first:
+      213: -8601624436058932345
+    second: Tile map_12
+  - first:
+      213: 7813143482223744512
+    second: Tile map_13
+  - first:
+      213: 2964210917301125730
+    second: Tile map_14
+  - first:
+      213: 8441683372577654821
+    second: Tile map_15
+  - first:
+      213: 8218536474930163042
+    second: Tile map_16
+  - first:
+      213: -7327705817191484006
+    second: Tile map_17
+  - first:
+      213: -6792936456077372096
+    second: Tile map_18
+  - first:
+      213: -5529902510719122770
+    second: Tile map_19
+  - first:
+      213: -2773092527421342992
+    second: Tile map_20
+  - first:
+      213: -5239339061076103542
+    second: Tile map_21
+  - first:
+      213: 3044683544454313004
+    second: Tile map_22
+  - first:
+      213: 7185912104533770349
+    second: Tile map_23
+  - first:
+      213: -8120264300322729941
+    second: Tile map_24
+  - first:
+      213: 8485945058821733452
+    second: Tile map_25
+  - first:
+      213: 2739411622536606929
+    second: Tile map_26
+  - first:
+      213: -5337610181427073204
+    second: Tile map_27
+  - first:
+      213: 5419050274021065494
+    second: Tile map_28
+  - first:
+      213: -4549216482227731207
+    second: Tile map_29
+  - first:
+      213: -6857984448597861527
+    second: Tile map_30
+  - first:
+      213: 7428292242048491792
+    second: Tile map_31
+  - first:
+      213: -2713470666998052976
+    second: Tile map_32
+  - first:
+      213: 2501132987790703906
+    second: Tile map_33
+  - first:
+      213: 6268095679821799671
+    second: Tile map_34
+  - first:
+      213: 4301751690340802580
+    second: Tile map_35
+  - first:
+      213: -6210543638605596764
+    second: Tile map_36
+  - first:
+      213: -6476077932641081648
+    second: Tile map_37
+  - first:
+      213: 2596095434647013427
+    second: Tile map_38
+  - first:
+      213: 7261712525146649060
+    second: Tile map_39
+  - first:
+      213: 5140753557034126514
+    second: Tile map_40
+  - first:
+      213: 3657701659662299600
+    second: Tile map_41
+  - first:
+      213: -8207269412365411262
+    second: Tile map_42
+  - first:
+      213: 9146086902063019245
+    second: Tile map_43
+  - first:
+      213: 2320186290358358275
+    second: Tile map_44
+  - first:
+      213: 3045427102633540612
+    second: Tile map_45
+  - first:
+      213: -7817714420180305993
+    second: Tile map_46
+  - first:
+      213: -5906917387498354052
+    second: Tile map_47
+  - first:
+      213: 1567809206306045821
+    second: Tile map_48
+  - first:
+      213: 8394393031710552337
+    second: Tile map_49
+  - first:
+      213: -2089832620726293589
+    second: Tile map_50
+  - first:
+      213: 6281674904243582569
+    second: Tile map_51
+  - first:
+      213: 4172835201906791577
+    second: Tile map_52
+  - first:
+      213: 374871752414696209
+    second: Tile map_53
+  - first:
+      213: 8579123442979578768
+    second: Tile map_54
+  - first:
+      213: 2231492507126554687
+    second: Tile map_55
+  - first:
+      213: -3149412423746662926
+    second: Tile map_56
+  - first:
+      213: 8217936573208682566
+    second: Tile map_57
+  - first:
+      213: 4692587883165239035
+    second: Tile map_58
+  - first:
+      213: -375726501034457206
+    second: Tile map_59
+  - first:
+      213: -4954227745572686846
+    second: Tile map_60
+  - first:
+      213: -5146942087993241500
+    second: Tile map_61
+  - first:
+      213: -2209637734786797656
+    second: Tile map_62
+  - first:
+      213: 532821166909944267
+    second: Tile map_63
+  - first:
+      213: 4929073478294300093
+    second: Tile map_64
+  - first:
+      213: -1784353020487649152
+    second: Tile map_65
+  - first:
+      213: -4222085151770142114
+    second: Tile map_66
+  - first:
+      213: -8033851631318973282
+    second: Tile map_67
+  - first:
+      213: -1233876499217367649
+    second: Tile map_68
+  - first:
+      213: 2578105917771333783
+    second: Tile map_69
+  - first:
+      213: -2648413240889939512
+    second: Tile map_70
+  - first:
+      213: 7702262214156360895
+    second: Tile map_71
+  - first:
+      213: -8055324725529215492
+    second: Tile map_72
+  - first:
+      213: -3339850206804298226
+    second: Tile map_73
+  - first:
+      213: 3584111209318151140
+    second: Tile map_74
+  - first:
+      213: -4208800310799861284
+    second: Tile map_75
+  - first:
+      213: -6194822152243496260
+    second: Tile map_76
+  - first:
+      213: 2062791064108719379
+    second: Tile map_77
+  - first:
+      213: -9161956024160925217
+    second: Tile map_78
+  - first:
+      213: 3661167548420397076
+    second: Tile map_79
+  - first:
+      213: 28100022111663663
+    second: Tile map_80
+  - first:
+      213: -3860034060536347215
+    second: Tile map_81
+  - first:
+      213: -1306657478893620991
+    second: Tile map_82
+  - first:
+      213: 7952715389615852774
+    second: Tile map_83
+  - first:
+      213: -1819266950513817704
+    second: Tile map_84
+  - first:
+      213: 6927366842456059112
+    second: Tile map_85
+  - first:
+      213: -741032318781148844
+    second: Tile map_86
+  - first:
+      213: 7018766197441521172
+    second: Tile map_87
+  - first:
+      213: -8613705193699829251
+    second: Tile map_88
+  - first:
+      213: -3525483568856083618
+    second: Tile map_89
+  - first:
+      213: -5967801984944640376
+    second: Tile map_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tile map_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 818
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cce7bc43bb36e790800000000000000
+      internalID: -7501242488066675516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_1
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 907
+        width: 90
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecfa3e2092d4f950800000000000000
+      internalID: 6482037280385727714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_2
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 907
+        width: 88
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36bd15cc840f8a50800000000000000
+      internalID: 6525439387732129342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_3
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 907
+        width: 89
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c681cc32f7a86f9e0800000000000000
+      internalID: -1587929539935463316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_4
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 907
+        width: 92
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c68224aa1b235ee0800000000000000
+      internalID: -1273626876192848184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_5
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 907
+        width: 94
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59740b01b8ea2a50800000000000000
+      internalID: 6497261259527059804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_6
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 664
+        width: 178
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de73e8fff133ed40800000000000000
+      internalID: 5612384536095850197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 908
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ea77515989d83c0800000000000000
+      internalID: -4355657498519687644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_8
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 662
+        width: 182
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c9fee1f68bc13d0800000000000000
+      internalID: -3234507644958958523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_9
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 907
+        width: 94
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650243c8385ad4500800000000000000
+      internalID: 382143527807885398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_10
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 662
+        width: 162
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c157834ebc69fb0800000000000000
+      internalID: -4641298184898536434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_11
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 907
+        width: 88
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855f64ee7fe18aa30800000000000000
+      internalID: 4226662300490593624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_12
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 908
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b33651624e0a880800000000000000
+      internalID: -8601624436058932345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_13
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 907
+        width: 90
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006da1de99cdd6c60800000000000000
+      internalID: 7813143482223744512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_14
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 554
+        width: 187
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262811dcf1ef22920800000000000000
+      internalID: 2964210917301125730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_15
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 818
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52800d82d42e62570800000000000000
+      internalID: 8441683372577654821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_16
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 817
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26dadc9516b1e0270800000000000000
+      internalID: 8218536474930163042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_17
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 544
+        width: 86
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95fcb31262ce4a90800000000000000
+      internalID: -7327705817191484006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_18
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 550
+        width: 166
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04515b1a844aab1a0800000000000000
+      internalID: -6792936456077372096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_19
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 206
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2cb0617f6d143b0800000000000000
+      internalID: -5529902510719122770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_20
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 183
+        width: 53
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fab2cde90ff389d0800000000000000
+      internalID: -2773092527421342992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_21
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 556
+        width: 122
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eeab612e02a47b0800000000000000
+      internalID: -5239339061076103542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_22
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 92
+        width: 40
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c243da06d83e04a20800000000000000
+      internalID: 3044683544454313004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_26
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 405
+        width: 134
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4fede4b58540620800000000000000
+      internalID: 2739411622536606929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_28
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 418
+        width: 212
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613420b4385543b40800000000000000
+      internalID: 5419050274021065494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_31
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 403
+        width: 105
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0112717ff68961760800000000000000
+      internalID: 7428292242048491792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_32
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 396
+        width: 135
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09783211ec0d75ad0800000000000000
+      internalID: -2713470666998052976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_34
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 380
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f060fd9fcfbcf650800000000000000
+      internalID: 6268095679821799671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_36
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 388
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7f9de2777bfc9a0800000000000000
+      internalID: -6210543638605596764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 276
+        width: 89
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6ae279e695026a0800000000000000
+      internalID: -6476077932641081648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_38
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 273
+        width: 79
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33806290b0f270420800000000000000
+      internalID: 2596095434647013427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_39
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 272
+        width: 57
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1fe524119c6c460800000000000000
+      internalID: 7261712525146649060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_40
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 274
+        width: 29
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc48dc8f10a75740800000000000000
+      internalID: 5140753557034126514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_41
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 279
+        width: 44
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d13786b744c2c230800000000000000
+      internalID: 3657701659662299600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_42
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 273
+        width: 45
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cd70414fbe91e80800000000000000
+      internalID: -8207269412365411262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_43
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 285
+        width: 36
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4b152549d6dee70800000000000000
+      internalID: 9146086902063019245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_45
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 279
+        width: 49
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cb1d180d7834a20800000000000000
+      internalID: 3045427102633540612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_47
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 282
+        width: 40
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a0598aee9660ea0800000000000000
+      internalID: -5906917387498354052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_48
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 273
+        width: 112
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f7571aa2af1c510800000000000000
+      internalID: 1567809206306045821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_51
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 212
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966bced2b0efc2750800000000000000
+      internalID: 6281674904243582569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_52
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 188
+        width: 27
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99456ebe183e8e930800000000000000
+      internalID: 4172835201906791577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_53
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 211
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11391076fdfc33500800000000000000
+      internalID: 374871752414696209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_54
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 209
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0932607315b2f0770800000000000000
+      internalID: 8579123442979578768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_55
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 215
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30693ebc9ad7fe10800000000000000
+      internalID: 2231492507126554687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_56
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 212
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdc06f361a0b44d0800000000000000
+      internalID: -3149412423746662926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_57
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 205
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6406bc8d5c9fb0270800000000000000
+      internalID: 8217936573208682566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_58
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 205
+        width: 61
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6cd5d31db6f1140800000000000000
+      internalID: 4692587883165239035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_59
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 210
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87042decb629caf0800000000000000
+      internalID: -375726501034457206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_63
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 88
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1f97e3706f46700800000000000000
+      internalID: 532821166909944267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_64
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 110
+        width: 76
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5e7819636976440800000000000000
+      internalID: 4929073478294300093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_65
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 118
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08830fbb164bc37e0800000000000000
+      internalID: -1784353020487649152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_68
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 101
+        width: 80
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d327f7cd360eee0800000000000000
+      internalID: -1233876499217367649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_69
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 116
+        width: 55
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790c71e3ca547c320800000000000000
+      internalID: 2578105917771333783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_70
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 116
+        width: 64
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c960567032fe3bd0800000000000000
+      internalID: -2648413240889939512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_71
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 117
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc14b9ecaee3ea60800000000000000
+      internalID: 7702262214156360895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_72
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 115
+        width: 55
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdf86057dcb53090800000000000000
+      internalID: -8055324725529215492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_73
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 121
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e063a64aee776a1d0800000000000000
+      internalID: -3339850206804298226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_74
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 112
+        width: 40
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e377eac7225db130800000000000000
+      internalID: 3584111209318151140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_75
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 17
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd97830aa665795c0800000000000000
+      internalID: -4208800310799861284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_76
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 3
+        width: 73
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba3ec8f212970aa0800000000000000
+      internalID: -6194822152243496260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_78
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 23
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd94324c9813ad080800000000000000
+      internalID: -9161956024160925217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_79
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 23
+        width: 80
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41819c2dc741fc230800000000000000
+      internalID: 3661167548420397076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_80
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 23
+        width: 64
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26752c32d4d36000800000000000000
+      internalID: 28100022111663663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_81
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 13
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b582d829776e6ac0800000000000000
+      internalID: -3860034060536347215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_82
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 19
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101307722f1dddde0800000000000000
+      internalID: -1306657478893620991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_84
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 32
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897040fe85aa0c6e0800000000000000
+      internalID: -1819266950513817704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_86
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 29
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45137ff380357b5f0800000000000000
+      internalID: -741032318781148844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_88
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 25
+        width: 61
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9959183c8f57880800000000000000
+      internalID: -8613705193699829251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile map_90
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 21
+        width: 35
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ee085a6bb1e2da0800000000000000
+      internalID: -5967801984944640376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6e5e10d8967e5434398c9a9da75c9ada
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tile map_0: -7501242488066675516
+      Tile map_1: 6482037280385727714
+      Tile map_10: -4641298184898536434
+      Tile map_11: 4226662300490593624
+      Tile map_12: -8601624436058932345
+      Tile map_13: 7813143482223744512
+      Tile map_14: 2964210917301125730
+      Tile map_15: 8441683372577654821
+      Tile map_16: 8218536474930163042
+      Tile map_17: -7327705817191484006
+      Tile map_18: -6792936456077372096
+      Tile map_19: -5529902510719122770
+      Tile map_2: 6525439387732129342
+      Tile map_20: -2773092527421342992
+      Tile map_21: -5239339061076103542
+      Tile map_22: 3044683544454313004
+      Tile map_23: 7185912104533770349
+      Tile map_24: -8120264300322729941
+      Tile map_25: 8485945058821733452
+      Tile map_26: 2739411622536606929
+      Tile map_27: -5337610181427073204
+      Tile map_28: 5419050274021065494
+      Tile map_29: -4549216482227731207
+      Tile map_3: -1587929539935463316
+      Tile map_30: -6857984448597861527
+      Tile map_31: 7428292242048491792
+      Tile map_32: -2713470666998052976
+      Tile map_33: 2501132987790703906
+      Tile map_34: 6268095679821799671
+      Tile map_35: 4301751690340802580
+      Tile map_36: -6210543638605596764
+      Tile map_37: -6476077932641081648
+      Tile map_38: 2596095434647013427
+      Tile map_39: 7261712525146649060
+      Tile map_4: -1273626876192848184
+      Tile map_40: 5140753557034126514
+      Tile map_41: 3657701659662299600
+      Tile map_42: -8207269412365411262
+      Tile map_43: 9146086902063019245
+      Tile map_44: 2320186290358358275
+      Tile map_45: 3045427102633540612
+      Tile map_46: -7817714420180305993
+      Tile map_47: -5906917387498354052
+      Tile map_48: 1567809206306045821
+      Tile map_49: 8394393031710552337
+      Tile map_5: 6497261259527059804
+      Tile map_50: -2089832620726293589
+      Tile map_51: 6281674904243582569
+      Tile map_52: 4172835201906791577
+      Tile map_53: 374871752414696209
+      Tile map_54: 8579123442979578768
+      Tile map_55: 2231492507126554687
+      Tile map_56: -3149412423746662926
+      Tile map_57: 8217936573208682566
+      Tile map_58: 4692587883165239035
+      Tile map_59: -375726501034457206
+      Tile map_6: 5612384536095850197
+      Tile map_60: -4954227745572686846
+      Tile map_61: -5146942087993241500
+      Tile map_62: -2209637734786797656
+      Tile map_63: 532821166909944267
+      Tile map_64: 4929073478294300093
+      Tile map_65: -1784353020487649152
+      Tile map_66: -4222085151770142114
+      Tile map_67: -8033851631318973282
+      Tile map_68: -1233876499217367649
+      Tile map_69: 2578105917771333783
+      Tile map_7: -4355657498519687644
+      Tile map_70: -2648413240889939512
+      Tile map_71: 7702262214156360895
+      Tile map_72: -8055324725529215492
+      Tile map_73: -3339850206804298226
+      Tile map_74: 3584111209318151140
+      Tile map_75: -4208800310799861284
+      Tile map_76: -6194822152243496260
+      Tile map_77: 2062791064108719379
+      Tile map_78: -9161956024160925217
+      Tile map_79: 3661167548420397076
+      Tile map_8: -3234507644958958523
+      Tile map_80: 28100022111663663
+      Tile map_81: -3860034060536347215
+      Tile map_82: -1306657478893620991
+      Tile map_83: 7952715389615852774
+      Tile map_84: -1819266950513817704
+      Tile map_85: 6927366842456059112
+      Tile map_86: -741032318781148844
+      Tile map_87: 7018766197441521172
+      Tile map_88: -8613705193699829251
+      Tile map_89: -3525483568856083618
+      Tile map_9: 382143527807885398
+      Tile map_90: -5967801984944640376
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
