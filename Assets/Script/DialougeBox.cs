@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.InputSystem;
 using TMPro;
 public class DialogueBox : MonoBehaviour
@@ -11,7 +12,9 @@ public class DialogueBox : MonoBehaviour
  public TMP_Text choiceText2;
  public bool isOpen = false;
  public Talk nearTalk;
+ public Door nearDoor;  
  private Talk current;
+ public Image portraitImage; 
  private int index = 0;
  private bool choosing = false;
 
@@ -27,6 +30,7 @@ void Update()
   {
    if (isOpen) { Next(); }
    else if (nearTalk != null) { Open(nearTalk); }
+   else if (nearDoor != null) { nearDoor.Use(); }
   }
  }
 
@@ -43,6 +47,10 @@ public void Open(Talk talk)
   nameText.text = current.lines[index].speaker;
   bodyText.text = current.lines[index].text;
   bool last = index == current.lines.Length - 1;
+  Sprite face = current.lines[index].portrait;   // 추가
+  portraitImage.sprite = face;   // 추가
+  portraitImage.gameObject.SetActive(face != null);   // 추가
+
   if (last && current.choice1 != "") { ShowChoices(); }
  }
 
