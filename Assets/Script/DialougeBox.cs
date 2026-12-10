@@ -54,18 +54,25 @@ public void Open(Talk talk)
   if (last && current.choice1 != "") { ShowChoices(); }
  }
 
-void Next()
- {
-  index += 1;
-  if (index < current.lines.Length) { ShowLine(); }
-  else { Close(); }
- }
+ void Next()
+    {
+        index += 1;
+        if (index < current.lines.Length) { ShowLine(); }
+        else
+        {
+            Talk ended = current;
+            Close();
+            ended.onEnd.Invoke();
+        }
+    }
+
  void ShowChoices()
  {
   choosing = true;
   choiceText1.text = "1. " + current.choice1;
   choiceText2.text = "2. " + current.choice2;
   choicePanel.SetActive(true);
+
  }
 
 void Choose(int number)

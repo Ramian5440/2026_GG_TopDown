@@ -14,7 +14,7 @@ public class PlayerStats : MonoBehaviour
     {
         string a = "체력 " + GameData.hp + " / " + GameData.maxHp;
         string b = "\n힘 " + GameData.attack;
-        statText.text = a + b + "\n커피 " + GameData.potions;
+        statText.text = a + b + "\n서류가방 " + GameData.potions;
     }
     public void AddHp(int amount)
     {

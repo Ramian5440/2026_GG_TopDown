@@ -7,6 +7,15 @@ public class Inventory : MonoBehaviour
  public void AddKey()
  {
   keys += 1;
-  keyText.text = "열쇠 " + keys;
+GameData.keys = keys;
+  keyText.text = "카드키 " + keys;
  }
+ void Start()
+  {
+        keys = GameData.keys;
+        keyText.text = "카드키 " + keys;
+    }
+
 }
+
+
